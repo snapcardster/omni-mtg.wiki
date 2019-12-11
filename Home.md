@@ -10,7 +10,8 @@ we discontinued the desktop app, use the play server app instead
 
 
 # How to deploy
-open the server project
+open the server project and run
+
 `sbt dist`
 
 then extract the
