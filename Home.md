@@ -5,8 +5,13 @@ get extensions,
 get products,
 delete from stock, ...
 
+# desktop?
+we discontinued the desktop app, use the play server app instead
+
+
 # How to deploy
-`sbt assembly`
+open the server project
+`sbt dist`
 
 then extract
 /universal/omni-snapshotXY.zip
